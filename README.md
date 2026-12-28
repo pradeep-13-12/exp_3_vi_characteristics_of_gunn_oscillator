@@ -1,6 +1,6 @@
 # exp_3_vi_characteristics_of_gunn_oscillator
 
-# Experiment 3 — V–I Characteristics of Gunn Oscillator
+# Experiment 3 — V–I Characteristics of Gunn Oscillator 
 
 ---
 
@@ -77,7 +77,7 @@ Although a Gunn oscillator can be amplitude-modulated with the bias voltage, a s
 
 ## Observation
 
-*(Include your own table relevant to the experiment.)*
+<img width="1080" height="1143" alt="WhatsApp Image 2026-12-12 at 08 58 49" src="https://github.com/user-attachments/assets/224ac5ed-eb2a-44da-a417-ec5ce06f661e" />
 
 ## Calculation
 
